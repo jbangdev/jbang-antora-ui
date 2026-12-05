@@ -1,6 +1,7 @@
-<article class="doc">
+{{!-- data-pagefind-body marks what jbang.dev's site search indexes; the title carries the component so "Installation" is unambiguous in results --}}
+<article class="doc" data-pagefind-body>
 {{#with page.title}}
-<h1 class="page">{{{this}}}</h1>
+<h1 class="page" data-pagefind-meta="title[data-search-title]" data-search-title="{{detag this}} - {{../page.component.title}}">{{{this}}}</h1>
 {{/with}}
 {{{page.contents}}}
 {{> pagination}}

@@ -102,34 +102,12 @@
   padding: 0;
 }
 
-/* The search box is the input itself, or DocSearch's wrapper once it loads; it shrinks on narrow screens */
+/* The search button (styled by jbang.dev's /assets/search/search.css); it shrinks on narrow screens */
 .jb-tools > :first-child {
   flex: 0 1 auto;
   width: calc(var(--mh-rem) * 8.5);
-  min-width: calc(var(--mh-rem) * 4);
+  min-width: calc(var(--mh-rem) * 2.5);
   margin-left: var(--mh-rem);
-}
-
-#search-input,
-[data-theme="dark"] #search-input {
-  width: 100%;
-  padding: calc(var(--mh-rem) * 0.35) calc(var(--mh-rem) * 0.85);
-  border: 1px solid var(--link-font-color);
-  border-radius: 999px;
-  background: var(--panel-background);
-  box-shadow: 0 0 0 3px var(--color-accent-soft);
-  color: var(--body-font-color);
-  font-family: var(--body-font-family);
-  font-size: calc(var(--mh-rem) * 0.85);
-  outline: none;
-}
-
-#search-input:focus {
-  box-shadow: 0 0 0 3px var(--color-accent-ring);
-}
-
-#search-input::placeholder {
-  color: var(--toolbar-muted-color);
 }
 
 .jb-tools .theme-toggle {
