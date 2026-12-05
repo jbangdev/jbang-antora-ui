@@ -1,20 +1,6 @@
-<script src="https://cdn.jsdelivr.net/npm/docsearch.js@2/dist/cdn/docsearch.min.js"></script>
-<script>
-var search = docsearch({
-  appId: '4EJ1Y6VISV',
-  apiKey: '7ab0733177a5304fe689e52ed96d5cb8',
-  indexName: 'jbangdev',
-  inputSelector: '#search-input',
-  autocompleteOptions: { hint: false, keyboardShortcuts: ['s'] },
-  algoliaOptions: { hitsPerPage: 10 }
-}).autocomplete
-search.on('autocomplete:closed', function () { search.autocomplete.setVal() })
-</script>
-<script>
-window.addEventListener('load', function focusSearchInput () {
-  window.removeEventListener('load', focusSearchInput)
-  document.querySelector('#search-input').focus()
-})
-</script>
+{{!-- Site search (Pagefind), shared with the rest of jbang.dev; search.js also reports searches to Google Analytics --}}
+<pagefind-modal reset-on-close></pagefind-modal>
+<script src="{{{siteRootPath}}}/../assets/search/search.js"></script>
+<script type="module" src="{{{siteRootPath}}}/../pagefind/pagefind-component-ui.js"></script>
 <script src="{{{uiRootPath}}}/js/site.js"></script>
 <script async src="{{{uiRootPath}}}/js/vendor/highlight.js"></script>
